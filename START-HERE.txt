@@ -1,0 +1,29 @@
+NimbusLab  |  Dhruv Sharma  |  2500321530068
+
+1. Extract the ZIP. Open the NimbusLab folder in VS Code.
+2. Install Node.js 24 LTS if you do not have it.
+3. Open Terminal > New Terminal. On Windows choose Command Prompt.
+4. In the folder with package.json, run these commands one at a time.
+
+   npm ci
+   npm run dev
+
+5. Open http://127.0.0.1:3000
+6. Choose Administrator or Student in the Local demo section.
+   You do not need a password, an API key or a cloud account for this demo.
+7. Use the sign-out icon at the bottom left to switch roles.
+   Press Ctrl+C in the terminal to stop the app.
+
+Try Create VM > Suggest a size with AI. Enter
+A Linux machine for a Python lab of 40 students
+
+For the 48-hour assignment, read these files before publishing.
+
+README.md                     Required project outline and API
+docs/Deployment.md            GitHub, Atlas, Render, Vercel and form steps
+docs/Demo-and-viva.md         Recording guide and viva questions
+docs/Testing.md               Test results and checks
+docs/NimbusLab-Architecture.png   Diagram for the form
+
+The cloud deployment, account links and student declaration are still pending.
+Declare the AI assistance accurately. Do not publish credentials or demo data.

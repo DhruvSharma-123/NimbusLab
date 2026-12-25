@@ -1,0 +1,6 @@
+.local
+server
+model
+docs
+test
+.env*
